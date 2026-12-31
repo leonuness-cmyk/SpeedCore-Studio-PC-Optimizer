@@ -2,7 +2,7 @@
 
 O **SpeedCore Studio** é um programa leve e nativo (.NET 8) criado na prática para dar mais fluidez, estabilidade de FPS e menor tempo de resposta em **PCs fracos, notebooks e máquinas gamers** — sem promessas milagrosas e **100% seguro contra Anti-Cheats**.
 
-👉 **[BAIXAR VERSÃO GRATUITA AGORA (Download Direto)](https://github.com)**  
+👉 **[BAIXAR VERSÃO GRATUITA AGORA (Download Direto)](https://github.com/leonuness-cmyk/SpeedCore-Studio-PC-Optimizer/releases/download/v1.0.0/SpeedCoreStudio_PRO_v1.0_Completo.zip)**  
 ⭐ **[ADQUIRIR LICENÇA PRO NA HOTMART (Ativação Imediata)](https://go.hotmart.com/X109306761Q)**
 
 ---
